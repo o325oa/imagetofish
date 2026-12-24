@@ -228,7 +228,7 @@
     gradient.addColorStop(0, '#0b3550');
     gradient.addColorStop(.48, '#08263f');
     gradient.addColorStop(1, '#04121f');
-    ctx.fillStyle = gradient;
+    ctx.fillStyle = "#ffffff";
     ctx.fillRect(0, 0, width, height);
 
     // Лучи света сверху — тонкие полупрозрачные градиентные полосы.
