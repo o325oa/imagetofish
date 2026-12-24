@@ -216,3 +216,11 @@ h2 { margin: 0; font-size: clamp(2.8rem, 6.3vw, 6rem); }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.ocean,
+.ocean-section,
+#ocean,
+.playground {
+    background: #ffffff !important;
+    background-image: none !important;
+}
